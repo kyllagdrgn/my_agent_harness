@@ -1,6 +1,11 @@
 # My Agent Harness
 
-An experimental workspace for learning how to build an AI agent harness by implementing one step by step.
+An experimental workspace for learning how to build an AI agent harness by implementing one step by step. Here are some search results that inspired this project:
+
+- [https://www.damiandemasi.com/projects/build-your-own-agent](https://www.damiandemasi.com/projects/build-your-own-agent)
+- [https://github.com/Colo-Codes/project-custom-llm-harness](https://github.com/Colo-Codes/project-custom-llm-harness)
+- [https://anthonymaio.substack.com/p/build-your-first-agent-harness-in](https://anthonymaio.substack.com/p/build-your-first-agent-harness-in)
+- [https://dev.to/robearlam/an-introduction-to-harness-engineering-3j9l](https://dev.to/robearlam/an-introduction-to-harness-engineering-3j9l)
 
 ## Overview
 
