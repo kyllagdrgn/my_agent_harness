@@ -1,0 +1,16 @@
+{
+  "name": "my-agent-harness",
+  "version": "0.1.0",
+  "description": "Experimental workspace for building an AI agent harness step by step",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
