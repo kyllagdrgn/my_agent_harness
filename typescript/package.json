@@ -11,6 +11,14 @@
     "test": "vitest"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=26.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsx": "^4.23.0",
+    "typescript": "^7.0.2"
   }
 }

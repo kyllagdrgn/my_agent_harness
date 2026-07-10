@@ -25,3 +25,5 @@ export class ContextManager {
       messages: [],
       maxMessages,
       trimStrategy:
+    }
+  }
