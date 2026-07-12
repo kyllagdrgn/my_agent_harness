@@ -1,5 +1,5 @@
-import { Message } from '../types';
-import { LlmClient, ToolCall } from './llm-client';
+import type { Message } from '../types.js';
+import type { LlmClient, ToolCall } from './llm-client.js';
 
 /**
  * Simple mock LLM client for testing during Phase 1.
