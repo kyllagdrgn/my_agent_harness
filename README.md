@@ -28,6 +28,42 @@ Build a personal assistant that can support daily work tasks with safe, auditabl
 - JSM and Jira
 - SharePoint and Confluence
 
+## Core Features
+
+### Phase 1: Foundation (Weeks 1-2)
+- [x] Project structure and TypeScript setup
+- [ ] LLM Client integration (Ollama)
+- [ ] Message types and data structures
+- [ ] Context Manager (FIFO-based message trimming)
+- [ ] Memory Store (short-term and long-term)
+- [ ] Tool Registry and Tool Call abstraction
+- [ ] Basic CLI interface for chat
+- [ ] Conversation loop (user input → LLM → response)
+
+### Phase 2: Core Infrastructure (Weeks 3-4)
+- [ ] Tool execution engine
+- [ ] Token counting and context window calculation
+- [ ] Message history persistence (JSON/SQLite)
+- [ ] Conversation state serialization
+- [ ] Error handling and graceful degradation
+- [ ] Logging framework
+- [ ] Unit tests for core components
+
+### Phase 3: First Integrations (Weeks 5-6)
+- [ ] Tool abstraction framework
+- [ ] Mock integration for testing
+- [ ] Basic file system tool (read/write operations)
+- [ ] Calculator/computation tool
+- [ ] Web search mock tool
+- [ ] Tool invocation from LLM responses
+
+### Phase 4: Reliability & Polish (Weeks 7-8)
+- [ ] Input validation and sanitization
+- [ ] Rate limiting and backoff strategies
+- [ ] Test suite with evaluation scenarios
+- [ ] Documentation and examples
+- [ ] Performance optimization
+
 ## Roadmap
 
 ### Phase 1: Foundation
