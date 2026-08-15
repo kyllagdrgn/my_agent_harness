@@ -34,9 +34,9 @@ export interface MemoryEntry {
   updatedAt: Date;
 }
 
-export interface AgentState {
-  context: ContextWindow;
-  memory: MemoryStore;
-  activeTools: ToolRegistry;
-  conversationId: string;
-}
+// export interface AgentState {
+//   context: ContextWindow;
+//   memory: MemoryStore;
+//   activeTools: ToolRegistry;
+//   conversationId: string;
+// }
