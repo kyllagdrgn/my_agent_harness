@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "description": "Experimental workspace for building an AI agent harness step by step",
   "type": "module",
-  "main": "dist/index.js",
+  "main": "dist/app.js",
   "scripts": {
     "build": "tsc",
-    "start": "node dist/index.js",
-    "dev": "tsx src/index.ts",
+    "start": "node dist/app.js",
+    "dev": "tsx watch src/app.ts",
     "test": "vitest"
   },
   "engines": {

@@ -21,15 +21,15 @@ Build a fully functional AI agent harness with local LLM support (Ollama), conte
 **Daily Tasks:**
 
 **Day 1 (2-3 hrs): TypeScript & Project Structure**
-- [ ] Verify Node.js 26+ and install dependencies
-- [ ] Set up development environment (dev mode with tsx)
-- [ ] Create `/src/index.ts` entry point
-- [ ] Add `.gitignore`, `.env.example`, basic logging setup
-- [ ] First working build & run test
+- [x] Verify Node.js 26+ and install dependencies
+- [x] Set up development environment (dev mode with tsx)
+- [x] Create `/src/app.ts` entry point
+- [x] Add `.gitignore`, `.env.example`, basic logging setup
+- [x] First working build & run test
 
 **Research:**
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/)
-- [Node.js Best Practices](https://nodejs.org/en/docs/guides/nodejs-logging/)
+- [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices)
 
 **Day 2 (2-3 hrs): Ollama Integration**
 - [ ] Install/verify Ollama locally
